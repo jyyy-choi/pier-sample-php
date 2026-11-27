@@ -1,0 +1,12 @@
+{
+  "name": "pier/sample-php",
+  "description": "pier 빌드 테스트용 PHP 샘플",
+  "require": {
+    "php": ">=8.2",
+    "nikic/fast-route": "^1.3"
+  },
+  "autoload": {
+    "psr-4": { "Pier\\Sample\\": "src/" }
+  },
+  "config": { "optimize-autoloader": true }
+}
